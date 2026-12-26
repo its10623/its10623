@@ -16,6 +16,6 @@ jobs:
       - name: Pull in velog posts
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://api.velog.io/rss/@its10623"
+          feed_list: "https://v3.velog.io/rss/@its10623"
           max_post_count: "5"
           readme_path: "./README.md"
